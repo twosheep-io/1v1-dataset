@@ -182,4 +182,8 @@ print(df.nlargest(5, "played_p1_win_pct")[["seed", "played_p1_win_pct", "p1_wins
 - **Challenge Dall Jax (1v1), Damara Jax (4P), or Racka Jax (4P C&K)** or review your own games with free Ultra reviews (within a daily limit) and 3,000+ setup puzzles: [twosheep.io/jax](https://twosheep.io/jax)
 - **Benchmark your own bot against ours** on the open-source ladder: [openhex.io](https://openhex.io)
 
+## License
+
+This dataset, writeup, and charts are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You are free to share, analyze, and adapt the data with attribution to TwoSheep.io.
+
 *(TwoSheep.io is a free, independent online alternative to Catan and is not affiliated with, sponsored by, or endorsed by Catan GmbH or Catan Studio.)*
